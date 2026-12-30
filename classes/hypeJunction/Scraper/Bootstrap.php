@@ -45,8 +45,6 @@ class Bootstrap extends PluginBootstrap {
 		elgg_register_plugin_hook_handler('extract:qualifiers', 'all', ExtractTokensFromText::class);
 		elgg_register_plugin_hook_handler('prepare', 'html', PrepareHtmlOutput::class, 100);
 
-		elgg_register_plugin_hook_handler('fields', 'object', AddFormField::class);
-
 		// Bookmark previews
 		if (elgg_is_active_plugin('bookmarks')) {
 			elgg_register_plugin_hook_handler('view_vars', 'river/elements/layout', AddBookmarkRiverPreview::class);
