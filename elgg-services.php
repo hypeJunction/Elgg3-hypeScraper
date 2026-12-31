@@ -2,7 +2,7 @@
 
 return [
 	'scraper.http_config' => \DI\create(\hypeJunction\Scraper\HttpConfig::class)
-		->constructor(\DI\get('hooks')),
+		->constructor(\DI\get('events')),
 
 	'scraper.http_client' => \DI\create(\GuzzleHttp\Client::class)
 		->constructor(\DI\factory([
